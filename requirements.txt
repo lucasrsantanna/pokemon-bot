@@ -1,0 +1,16 @@
+# Pokemon OT Bot - Dependências Python
+
+# Automação de interface
+pyautogui>=0.9.53
+
+# Processamento de imagens
+Pillow>=9.0.0
+opencv-python>=4.5.0
+
+# Computação numérica (requerido pelo OpenCV)
+numpy>=1.21.0
+
+# GUI (Tkinter vem com Python, mas algumas distribuições Linux precisam instalar separadamente)
+# Ubuntu/Debian: sudo apt-get install python3-tk
+# Fedora: sudo dnf install python3-tkinter
+# Arch: sudo pacman -S tk
